@@ -1,0 +1,17 @@
+{
+  "name": "fist-of-resistance-slingshot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple Angry Birds-style slingshot physics game built with Phaser 3, MatterJS, and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.70.0"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
